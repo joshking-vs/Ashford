@@ -1,0 +1,72 @@
+:root {
+  --ashford-blue: #38405F;
+  --ashford-red: #7C0B2B;
+  --ashford-light: #F8F9FA;
+}
+
+
+body {
+  font-family: 'Montserrat', sans-serif; /* A sharper, professional font */
+  background-color: var(--ashford-light);
+  color: var(--ashford-blue);
+}
+
+/* Custom Aesthetic Buttons */
+.btn-ashford-blue {
+  background-color: var(--ashford-blue);
+  color: white;
+  border-radius: 50px;
+  padding: 10px 25px;
+  transition: all 0.3s ease;
+}
+
+.btn-ashford-red {
+  background-color: var(--ashford-red);
+  color: white;
+  border-radius: 50px;
+  padding: 10px 25px;
+}
+
+/* Smooth Page Transitions (Framer Motion initial/animate/exit belong in JS, not CSS) */
+@keyframes page-transition-enter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-transition {
+  animation: page-transition-enter 0.35s ease forwards;
+}
+
+.transition-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.transition-hover:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(56, 64, 95, 0.1) !important;
+}
+
+/* src/index.css */
+
+/* Custom shadow to mimic the one on the top links */
+.shadow-lg {
+  box-shadow: 0 20px 60px rgba(56, 64, 95, 0.08) !important;
+}
+
+/* Ensure font is sharp and professional */
+footer h6 {
+  font-family: 'Montserrat', sans-serif; /* A corporate, sharp font */
+  font-size: 0.8rem;
+  font-weight: 700 !important;
+}
+
+/* Specific styling for the copyright address text */
+.text-xs {
+  font-family: 'Inter', sans-serif;
+  letter-spacing: 0.5px;
+}
